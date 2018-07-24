@@ -10,7 +10,7 @@
 
 # oldies but goodies
 * [https://docs.oracle.com/javase/8/docs/api/](https://docs.oracle.com/javase/8/docs/api/)
-* [http://www.dipmat.univpm.it/~demeio/public/the_c_programming_language_2.pdf] (http://www.dipmat.univpm.it/~demeio/public/the_c_programming_language_2.pdf)
+* [http://www.dipmat.univpm.it/~demeio/public/the_c_programming_language_2.pdf](http://www.dipmat.univpm.it/~demeio/public/the_c_programming_language_2.pdf)
 * [http://web.mit.edu/alexmv/6.037/sicp.pdf](http://web.mit.edu/alexmv/6.037/sicp.pdf)
 
 # functionally flavored
