@@ -9,7 +9,7 @@
 * [https://github.com/getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)
 
 ### version control
- * [Version Control](https://git-scm.com/doc)
+ * [git documentation](https://git-scm.com/doc)
 
 ### keepin' secure
  * [How to Setup SSH Keys](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
