@@ -6,6 +6,9 @@
 * [https://www.contentful.com/](https://www.contentful.com/)
 * [https://www.netlify.com/](https://www.netlify.com/)
 
+### API Design
+ * [https://swagger.io/](https://swagger.io/)
+
 ### javascript takes over the world
 * [https://nodejs.org/en/](https://nodejs.org/en/)
 * [https://7chan.org/pr/src/OReilly_JavaScript_The_Good_Parts_May_2008.pdf](https://7chan.org/pr/src/OReilly_JavaScript_The_Good_Parts_May_2008.pdf)
